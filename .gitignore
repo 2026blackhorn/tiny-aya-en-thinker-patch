@@ -1,0 +1,10 @@
+*.safetensors
+*.gguf
+*.bin
+*.pt
+*.jsonl
+*.parquet
+patch/
+patches/
+.env
+__pycache__/

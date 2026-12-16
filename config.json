@@ -1,0 +1,5 @@
+{
+ "variant_repo": "CohereLabs/tiny-aya-en-thinker",
+ "base_repo": "CohereLabs/tiny-aya-base-32K",
+ "kind": "model"
+}
